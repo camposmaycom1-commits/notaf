@@ -1,0 +1,108 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>Status do Pedido</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #fff;
+    }
+
+    header {
+      padding: 10px;
+      text-align: left;
+      border-bottom: 1px solid #ccc;
+    }
+
+    header img {
+      height: 40px;
+    }
+
+    .titulo {
+      font-size: 18px;
+      padding: 15px;
+    }
+
+    .box {
+      background-color: #e0e0e0;
+      margin: 10px;
+      border-radius: 15px;
+      padding: 20px;
+    }
+
+    .status-area {
+      background-color: #000;
+      color: #fff;
+      padding: 10px;
+      border-radius: 10px 10px 0 0;
+      font-weight: bold;
+    }
+
+    .status-item {
+      display: flex;
+      align-items: center;
+      padding: 15px;
+      background-color: #fff;
+      border-bottom: 1px solid #ccc;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .status-item:last-child {
+      border-bottom: none;
+    }
+
+    .status-item img {
+      width: 22px;
+      height: 22px;
+      margin-right: 10px;
+    }
+
+    .msg {
+      font-size: 14px;
+      padding: 15px;
+      text-align: center;
+      color: #e60000;
+    }
+
+    .btn {
+      display: block;
+      margin: 0 auto;
+      padding: 15px;
+      background-color: #00e64d;
+      color: white;
+      font-weight: bold;
+      border: none;
+      border-radius: 10px;
+      font-size: 16px;
+      width: 90%;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="images/brasao.png" alt="Logo">
+  </header>
+
+  <div class="titulo">Seus pedidos</div>
+
+  <div class="box">
+    <div class="status-area">Status</div>
+    <div class="status-item">
+      <img src="images/i1.png" alt="Concluído">
+      Pagamento concluído
+    </div>
+    <div class="status-item">
+      <img src="images/i2.png" alt="Atenção">
+      Emita sua nota fiscal
+    </div>
+    <div class="msg">
+      Parabéns! Seu pagamento foi concluído com sucesso, agora é necessário que faça a emissão da Nota Fiscal. Clique abaixo para prosseguir!
+    </div>
+    <button class="btn" onclick="window.location.href='index2.html'">Emitir Nota Fiscal ➤</button>
+  </div>
+
+
+</body></html>

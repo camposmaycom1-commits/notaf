@@ -1,0 +1,144 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>Emissão da Nota Fiscal</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f2f2f2;
+    }
+
+    header {
+      background-color: #fff;
+      padding: 10px 20px;
+      border-bottom: 1px solid #ccc;
+      display: flex;
+      align-items: center;
+    }
+
+    header img {
+      height: 40px;
+    }
+
+    .titulo {
+      font-size: 18px;
+      font-weight: bold;
+      padding: 15px 20px 5px;
+      color: #444;
+    }
+
+    .box {
+      background-color: #e0e0e0;
+      margin: 15px;
+      border-radius: 15px;
+      padding: 20px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.05);
+    }
+
+    .alert {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 15px;
+      background-color: #fff;
+      border-radius: 10px;
+      font-weight: bold;
+      font-size: 14px;
+      margin-bottom: 10px;
+      opacity: 0;
+      transform: translateY(10px);
+      transition: all 0.5s ease;
+    }
+
+    .alert img {
+      width: 24px;
+      height: 24px;
+    }
+
+    .alert.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .red-msg {
+      display: flex;
+      align-items: center;
+      background-color: #d50000;
+      color: white;
+      border-radius: 10px;
+      font-size: 13px;
+      padding: 12px;
+      font-weight: bold;
+      gap: 10px;
+      opacity: 0;
+      transform: translateY(10px);
+      transition: all 0.5s ease;
+    }
+
+    .red-msg img {
+      width: 24px;
+      height: 24px;
+    }
+
+    .red-msg.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .btn {
+      display: block;
+      margin: 30px auto 0;
+      padding: 15px;
+      background-color: #00e64d;
+      color: white;
+      font-weight: bold;
+      border: none;
+      border-radius: 10px;
+      font-size: 16px;
+      width: 90%;
+      cursor: pointer;
+      opacity: 0;
+      transition: opacity 0.4s ease;
+    }
+
+    .btn.show {
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="imagis/brasao.png" alt="Logo">
+  </header>
+
+  <div class="titulo">Emissão da Nota Fiscal</div>
+
+  <div class="box">
+    <div class="alert show" id="alert1">
+      <img src="imagis/i3.png" alt="nota">
+      Nota fiscal sendo emitida!
+    </div>
+
+    <div class="alert" id="alert2">
+      <img src="imagis/i4.png" alt="pendencia">
+      Identificamos que existe uma pendência no seu pedido!
+    </div>
+
+    <div class="red-msg" id="alert3">
+      <img src="imagis/i5.png" alt="exclamacao">
+      É necessário realizar o pagamento da TENF (Taxa de Emissão da Nota Fiscal) para Emitir a Nota Fiscal do seu produto e realizarmos o despacho. No valor único de R$28,40
+    </div>
+
+    <button class="btn" id="btnPagar" onclick="window.location.href='https://pay.risepay.com.br/Pay/4b54a873c5d7493f8456a8929257b0ef'">Pagar o TENF ➤</button>
+  </div>
+
+  <script>
+    setTimeout(() => document.getElementById('alert1').classList.add('show'), 500);
+    setTimeout(() => document.getElementById('alert2').classList.add('show'), 1500);
+    setTimeout(() => document.getElementById('alert3').classList.add('show'), 2500);
+    setTimeout(() => document.getElementById('btnPagar').classList.add('show'), 3500);
+  </script>
+
+
+</body></html>
